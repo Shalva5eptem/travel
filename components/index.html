@@ -7,6 +7,91 @@
     <title>form-section</title>
   </head>
   <body>
+    <section class="reviews-section">
+      <div class="reviews-container">
+        <div class="reviews-header">
+          <h2 class="reviews-title">Reviews</h2>
+          <a href="#" class="reviews-all">See all</a>
+        </div>
+
+        <div class="reviews-track">
+          <article class="review-card is-active">
+            <div class="review-media">
+              <div class="review-placeholder"></div>
+            </div>
+            <div class="review-body">
+              <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
+              <p class="review-text">
+                The trip was full and very well organized. The route was planned
+                down to the smallest detail, the guide told fascinating stories,
+                and it was always comfortable on the road. I will definitely go
+                back again and recommend it to my friends.
+              </p>
+            </div>
+            <span class="review-quote"></span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-media">
+              <img
+                src="./images/photo.jpg"
+                alt="Иван Иванов, 25 лет"
+                class="review-photo"
+              />
+            </div>
+            <div class="review-body">
+              <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
+              <p class="review-text">
+                The trip was full and very well organized. The route was planned
+                down to the smallest detail, the guide told fascinating stories,
+                and it was always comfortable on the road. I will definitely go
+                back again and recommend it to my friends.
+              </p>
+            </div>
+            <span class="review-quote" aria-hidden="true">”</span>
+          </article>
+        </div>
+
+        <div class="reviews-controls">
+          <div class="reviews-arrows">
+            <button
+              type="button"
+              class="arrow-btn"
+            >
+              <svg viewBox="0 0 24 24" class="arrow-icon">
+                <path
+                  d="M15 5l-7 7 7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="arrow-btn is-active"
+            >
+              <svg viewBox="0 0 24 24" class="arrow-icon">
+                <path
+                  d="M9 5l7 7-7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div class="reviews-progress">
+            <div class="reviews-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="form-section">
       <div>
         <h1>Any questions?</h1>
