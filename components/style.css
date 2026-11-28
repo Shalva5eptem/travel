@@ -18,27 +18,23 @@ body {
   color: #282828;
   overflow: hidden;
 }
-
 .reviews-container {
   max-width: 1140px;
   margin: 0 auto;
   padding: 0 20px;
 }
-
 .reviews-header {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   margin-bottom: 36px;
 }
-
 .reviews-title {
   margin: 0;
   font-size: 24px;
   font-weight: 700;
   color: #0499dd;
 }
-
 .reviews-all {
   font-size: 14px;
   font-weight: 500;
@@ -46,12 +42,10 @@ body {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-
 .reviews-track {
   display: flex;
   gap: 24px;
 }
-
 .review-card {
   position: relative;
   flex: 0 0 680px;
@@ -67,45 +61,38 @@ body {
   background-repeat: no-repeat;
   background-position: bottom right;
 }
-
 .review-card.is-active {
   border: 1.5px solid #5c769b;
 }
-
 .review-media {
   flex: 0 0 215px;
   height: 254px;
   border-radius: 8px;
   overflow: hidden;
 }
-
 .review-placeholder {
   width: 100%;
   height: 100%;
   background-color: #c4c4c4;
   border-radius: 8px;
 }
-
 .review-photo {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
-
 .review-body {
   position: relative;
   z-index: 1;
   flex: 1;
 }
-
 .review-author {
   margin: 0 0 14px;
   font-size: 15px;
   font-weight: 700;
   color: #282828;
 }
-
 .review-text {
   margin: 0;
   font-size: 14px;
@@ -113,24 +100,17 @@ body {
   line-height: 1.55;
   color: #282828;
 }
-
-.review-quote {
-
-}
-
 .reviews-controls {
   margin-top: 32px;
   display: flex;
   align-items: center;
   gap: 36px;
 }
-
 .reviews-arrows {
   display: flex;
   align-items: center;
   gap: 18px;
 }
-
 .arrow-btn {
   padding: 0;
   border: none;
@@ -141,29 +121,24 @@ body {
   align-items: center;
   justify-content: center;
 }
-
 .arrow-btn.is-active {
   color: #0499dd;
 }
-
 .arrow-icon {
   width: 24px;
   height: 24px;
 }
-
 .reviews-progress {
   position: relative;
   flex: 1;
   height: 2px;
   background-color: #e0e0e0;
 }
-
 .reviews-progress-fill {
   width: 18%;
   height: 100%;
   background-color: #0499dd;
 }
-
 .form-section {
   display: flex;
   justify-content: flex-end;
@@ -235,11 +210,11 @@ body {
 #submit:active {
   transform: scale(0.98);
 }.site-footer {
+  display: flex;
+  align-items: center;
   width: 100%;
   min-height: 173px;
   background-color: #ededed;
-  display: flex;
-  align-items: center;
   font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
   color: #282828;
 }
