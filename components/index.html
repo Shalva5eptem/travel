@@ -4,127 +4,123 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
-    <title>form-section</title>
+    <title>PeroTravel — Reviews</title>
   </head>
   <body>
-    <section class="reviews-section">
-      <div class="reviews-container">
-        <div class="reviews-header">
-          <h2 class="reviews-title">Reviews</h2>
-          <a href="#" class="reviews-all">See all</a>
-        </div>
-
-        <div class="reviews-track">
-          <article class="review-card is-active">
-            <div class="review-media">
-              <div class="review-placeholder"></div>
-            </div>
-            <div class="review-body">
-              <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
-              <p class="review-text">
-                The trip was full and very well organized. The route was planned
-                down to the smallest detail, the guide told fascinating stories,
-                and it was always comfortable on the road. I will definitely go
-                back again and recommend it to my friends.
-              </p>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-media">
-              <img
-                src="./images/photo.jpg"
-                alt="Иван Иванов, 25 лет"
-                class="review-photo"
-              />
-            </div>
-            <div class="review-body">
-              <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
-              <p class="review-text">
-                The trip was full and very well organized. The route was planned
-                down to the smallest detail, the guide told fascinating stories,
-                and it was always comfortable on the road. I will definitely go
-                back again and recommend it to my friends.
-              </p>
-            </div>
-            <span class="review-quote" aria-hidden="true">”</span>
-          </article>
-        </div>
-
-        <div class="reviews-controls">
-          <div class="reviews-arrows">
-            <button
-              type="button"
-              class="arrow-btn"
-            >
-              <svg viewBox="0 0 24 24" class="arrow-icon">
-                <path
-                  d="M15 5l-7 7 7 7"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </button>
-            <button
-              type="button"
-              class="arrow-btn is-active"
-            >
-              <svg viewBox="0 0 24 24" class="arrow-icon">
-                <path
-                  d="M9 5l7 7-7 7"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </button>
+    <main>
+      <section class="reviews-section">
+        <div class="reviews-container">
+          <div class="reviews-header">
+            <h2 class="reviews-title">Reviews</h2>
+            <a href="#" class="reviews-all">See all</a>
           </div>
 
-          <div class="reviews-progress">
-            <div class="reviews-progress-fill"></div>
+          <div class="reviews-track">
+            <article class="review-card is-active">
+              <div class="review-media">
+                <div class="review-placeholder"></div>
+              </div>
+              <div class="review-body">
+                <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
+                <p class="review-text">
+                  The trip was full and very well organized. The route was planned
+                  down to the smallest detail, the guide told fascinating stories,
+                  and it was always comfortable on the road. I will definitely go
+                  back again and recommend it to my friends.
+                </p>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-media">
+                <img
+                  src="./images/photo.jpg"
+                  alt="Ivan Ivanov, 25 years old"
+                  class="review-photo"
+                />
+              </div>
+              <div class="review-body">
+                <h3 class="review-author">Ivan Ivanov, 25 years old</h3>
+                <p class="review-text">
+                  The trip was full and very well organized. The route was planned
+                  down to the smallest detail, the guide told fascinating stories,
+                  and it was always comfortable on the road. I will definitely go
+                  back again and recommend it to my friends.
+                </p>
+              </div>
+              <span class="review-quote">”</span>
+            </article>
+          </div>
+
+          <div class="reviews-controls">
+            <div class="reviews-arrows">
+              <button type="button" class="arrow-btn">
+                <svg viewBox="0 0 24 24" class="arrow-icon">
+                  <path
+                    d="M15 5l-7 7 7 7"
+                    stroke-width="1.8"
+                  />
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="arrow-btn is-active"
+                aria-label="Next review"
+              >
+                <svg viewBox="0 0 24 24" class="arrow-icon">
+                  <path
+                    d="M9 5l7 7-7 7"
+                    stroke-width="1.8"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="reviews-progress">
+              <div class="reviews-progress-fill"></div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="form-section">
-      <div>
-        <h1>Any questions?</h1>
-        <p>Leave a request and we’ll get back to you</p>
-        <form action="#">
-          <input
-            class="underline-input"
-            type="text"
-            name="text"
-            placeholder="Name"
-          />
-          <input
-            class="underline-input"
-            type="tel"
-            name="tel"
-            placeholder="Phone"
-          />
-          <input
-            class="underline-input"
-            type="email"
-            name="email"
-            placeholder="Email"
-          />
-          <button id="submit">Submit an application</button>
-        </form>
-      </div>
-    </section>
+      </section>
+
+      <section class="form-section">
+        <div class="form-panel">
+          <h1>Any questions?</h1>
+          <p>Leave a request and we’ll get back to you</p>
+          <form action="#">
+            <input
+              class="underline-input"
+              type="text"
+              name="name"
+              placeholder="Name"
+              aria-label="Name"
+            />
+            <input
+              class="underline-input"
+              type="tel"
+              name="tel"
+              placeholder="Phone"
+              aria-label="Phone"
+            />
+            <input
+              class="underline-input"
+              type="email"
+              name="email"
+              placeholder="Email"
+              aria-label="Email"
+            />
+            <button id="submit" type="submit">Submit an application</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
     <footer class="site-footer">
       <div class="footer-container">
         <a href="#" class="footer-logo">
           <img src="./images/logo.png" alt="PeroTravel" />
         </a>
 
-        <nav class="footer-nav">
+        <nav class="footer-nav" aria-label="Footer navigation">
           <a href="#">Home</a>
           <a href="#">Tours</a>
           <a href="#">Personal account</a>
@@ -191,9 +187,9 @@
             <span>office@perotravel.ru</span>
           </a>
           <div class="social-links">
-            <a href="#" class="social-icon vk" aria-label="VK">VK</a>
-            <a href="#" class="social-icon ig" aria-label="Instagram">
-              <svg viewBox="0 0 24 24">
+            <a href="#" class="social-icon vk">VK</a>
+            <a href="#" class="social-icon ig">
+              <svg>
                 <rect
                   x="3"
                   y="3"
@@ -215,7 +211,7 @@
                 <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
               </svg>
             </a>
-            <a href="#" class="social-icon fb" aria-label="Facebook">
+            <a href="#" class="social-icon fb">
               <svg viewBox="0 0 24 24">
                 <path
                   d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1z"
