@@ -1,11 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tours and trips through the most beautiful places in Georgia with Pero Travel."
+    />
+    <title>Pero Travel — Travel with us</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="page-shell">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a class="brand-mark" href="#home" aria-label="Pero Travel — home">
+            <svg viewBox="0 0 48 52" aria-hidden="true">
+              <path d="M5 18C7 8 15 3 24 3s17 5 19 15L24 25 5 18Z" />
+              <path d="m8 18 16 26 16-26M24 25v20m-5-8h10" />
+            </svg>
+          </a>
+          <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#excursions">Tours</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contacts">Contact</a>
+          </div>
+          <a class="nav-phone" href="tel:+995555123456">+995 555 12 34 56</a>
+        </nav>
+
+        <div class="hero-copy">
+          <p class="eyebrow">DISCOVER GEORGIA</p>
+          <h1>
+            <span class="hero-title-top">TRAVEL</span>
+            <span class="hero-script">with</span>
+            <span class="hero-outline">PERO TRAVEL</span>
+          </h1>
+          <a class="button button-primary" href="#excursions">Explore tours <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="social-links" aria-label="Follow us">
+          <a href="#contacts" aria-label="Instagram">◎</a>
+          <a href="#contacts" aria-label="Facebook">f</a>
+          <a href="#contacts" aria-label="YouTube">▶</a>
+        </div>
+
+        <div class="hero-gallery" aria-label="Travel moments">
+          <a class="preview-card preview-canoe" href="#gallery" aria-label="View travel photos">
+            <img src="./canoe.jpg" alt="A traveler canoeing among the mountains" />
+            <span class="play-icon" aria-hidden="true">▶</span>
+          </a>
+          <a class="preview-card" href="#gallery" aria-label="View valley photos">
+            <img src="./valley.jpg" alt="A green mountain valley" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section excursions-section" id="excursions">
+        <div class="page-shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">CHOOSE YOUR ADVENTURE</p>
+              <h2>Popular tours</h2>
+            </div>
+            <a class="text-link" href="#excursions">All tours <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="tour-grid">
+            <article class="tour-card">
+              <img src="./valley.jpg" alt="A mountain road winding through the forest" />
+              <div class="tour-info">
+                <p class="tour-category">Day trip</p>
+                <h3>The beauty of Kakheti</h3>
+                <p>Discover local wine traditions and the charming streets of the old town.</p>
+                <a class="button button-small" href="#contacts">Learn more <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="tour-card">
+              <img src="./canoe.jpg" alt="A canoe on a mountain lake" />
+              <div class="tour-info">
+                <p class="tour-category">Adventure</p>
+                <h3>Mountain Adjara</h3>
+                <p>Waterfalls, mountain scenery, and some of Georgia's most beautiful roads.</p>
+                <a class="button button-small" href="#contacts">Learn more <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="tour-card">
+              <img src="./waterfall.jpg" alt="A waterfall in the mountains" />
+              <div class="tour-info">
+                <p class="tour-category">Full-day tour</p>
+                <h3>Waterfalls and canyons</h3>
+                <p>A trip for anyone who wants to experience nature at its most powerful.</p>
+                <a class="button button-small" href="#contacts">Learn more <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+          <div class="carousel-controls" aria-hidden="true"><span>←</span><span>→</span><i></i></div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="page-shell about-layout">
+          <div class="about-photo">
+            <img src="./valley.jpg" alt="A mountain landscape in Georgia" />
+          </div>
+          <div class="about-card">
+            <p class="section-kicker">GET TO KNOW GEORGIA</p>
+            <h2>About us</h2>
+            <p>
+            Pero Travel is a team of people who love Georgia. We create
+            journeys that invite you to slow down, look around, and discover
+            something new.
+            </p>
+            <p>
+            We'll take you beyond the usual stops, share local stories, and
+            make sure every day of your trip feels special.
+            </p>
+            <a class="text-link" href="#contacts">More about us <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+      </section>
+    </main>
+  </body>
 </html>
